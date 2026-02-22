@@ -1,0 +1,1478 @@
+[
+  {
+    "id": 350,
+    "english": "convenient",
+    "answers": [
+      "便利な",
+      "都合のよい"
+    ]
+  },
+  {
+    "id": 351,
+    "english": "crazy",
+    "answers": [
+      "夢中で",
+      "頭の狂った"
+    ]
+  },
+  {
+    "id": 352,
+    "english": "funny",
+    "answers": [
+      "おかしい"
+    ]
+  },
+  {
+    "id": 353,
+    "english": "secret",
+    "answers": [
+      "秘密の"
+    ]
+  },
+  {
+    "id": 354,
+    "english": "remote",
+    "answers": [
+      "遠く離れた"
+    ]
+  },
+  {
+    "id": 355,
+    "english": "wake",
+    "answers": [
+      "目を覚ます"
+    ]
+  },
+  {
+    "id": 356,
+    "english": "release",
+    "answers": [
+      "解放する"
+    ]
+  },
+  {
+    "id": 357,
+    "english": "establish",
+    "answers": [
+      "設立する"
+    ]
+  },
+  {
+    "id": 358,
+    "english": "examine",
+    "answers": [
+      "調べる"
+    ]
+  },
+  {
+    "id": 359,
+    "english": "celebrate",
+    "answers": [
+      "祝う"
+    ]
+  },
+  {
+    "id": 360,
+    "english": "float",
+    "answers": [
+      "浮く",
+      "漂う"
+    ]
+  },
+  {
+    "id": 361,
+    "english": "recommend",
+    "answers": [
+      "推薦する"
+    ]
+  },
+  {
+    "id": 362,
+    "english": "supply",
+    "answers": [
+      "供給する"
+    ]
+  },
+  {
+    "id": 363,
+    "english": "disappear",
+    "answers": [
+      "見えなくなる"
+    ]
+  },
+  {
+    "id": 364,
+    "english": "apologize",
+    "answers": [
+      "謝る"
+    ]
+  },
+  {
+    "id": 365,
+    "english": "paint",
+    "answers": [
+      "塗る"
+    ]
+  },
+  {
+    "id": 366,
+    "english": "pull",
+    "answers": [
+      "引く",
+      "引っ張る"
+    ]
+  },
+  {
+    "id": 367,
+    "english": "print",
+    "answers": [
+      "印刷する"
+    ]
+  },
+  {
+    "id": 368,
+    "english": "lift",
+    "answers": [
+      "持ち上げる"
+    ]
+  },
+  {
+    "id": 369,
+    "english": "separate",
+    "answers": [
+      "分ける"
+    ]
+  },
+  {
+    "id": 370,
+    "english": "melt",
+    "answers": [
+      "溶かす",
+      "溶ける"
+    ]
+  },
+  {
+    "id": 371,
+    "english": "strike",
+    "answers": [
+      "強く打つ"
+    ]
+  },
+  {
+    "id": 372,
+    "english": "blow",
+    "answers": [
+      "吹き飛ばす"
+    ]
+  },
+  {
+    "id": 373,
+    "english": "let",
+    "answers": [
+      "させてやる"
+    ]
+  },
+  {
+    "id": 374,
+    "english": "roll",
+    "answers": [
+      "転がす",
+      "転がる"
+    ]
+  },
+  {
+    "id": 375,
+    "english": "recover",
+    "answers": [
+      "回復する"
+    ]
+  },
+  {
+    "id": 376,
+    "english": "surround",
+    "answers": [
+      "取り囲む",
+      "囲む"
+    ]
+  },
+  {
+    "id": 377,
+    "english": "doubt",
+    "answers": [
+      "疑う"
+    ]
+  },
+  {
+    "id": 378,
+    "english": "display",
+    "answers": [
+      "展示する",
+      "陳列する"
+    ]
+  },
+  {
+    "id": 379,
+    "english": "announce",
+    "answers": [
+      "発表する"
+    ]
+  },
+  {
+    "id": 380,
+    "english": "support",
+    "answers": [
+      "支持する"
+    ]
+  },
+  {
+    "id": 381,
+    "english": "act",
+    "answers": [
+      "行動する"
+    ]
+  },
+  {
+    "id": 382,
+    "english": "repeat",
+    "answers": [
+      "繰り返す"
+    ]
+  },
+  {
+    "id": 383,
+    "english": "count",
+    "answers": [
+      "数える"
+    ]
+  },
+  {
+    "id": 384,
+    "english": "compare",
+    "answers": [
+      "比べる"
+    ]
+  },
+  {
+    "id": 385,
+    "english": "shine",
+    "answers": [
+      "輝く"
+    ]
+  },
+  {
+    "id": 386,
+    "english": "replace",
+    "answers": [
+      "に取って代わる"
+    ]
+  },
+  {
+    "id": 387,
+    "english": "reality",
+    "answers": [
+      "現実"
+    ]
+  },
+  {
+    "id": 388,
+    "english": "strength",
+    "answers": [
+      "力",
+      "強さ"
+    ]
+  },
+  {
+    "id": 389,
+    "english": "era",
+    "answers": [
+      "時代"
+    ]
+  },
+  {
+    "id": 390,
+    "english": "area",
+    "answers": [
+      "区域",
+      "地域"
+    ]
+  },
+  {
+    "id": 391,
+    "english": "respect",
+    "answers": [
+      "尊敬"
+    ]
+  },
+  {
+    "id": 392,
+    "english": "pressure",
+    "answers": [
+      "重圧"
+    ]
+  },
+  {
+    "id": 393,
+    "english": "pleasure",
+    "answers": [
+      "喜び",
+      "楽しみ"
+    ]
+  },
+  {
+    "id": 394,
+    "english": "favor",
+    "answers": [
+      "親切な行為"
+    ]
+  },
+  {
+    "id": 395,
+    "english": "statue",
+    "answers": [
+      "像"
+    ]
+  },
+  {
+    "id": 396,
+    "english": "limit",
+    "answers": [
+      "限度",
+      "限界"
+    ]
+  },
+  {
+    "id": 397,
+    "english": "bottom",
+    "answers": [
+      "下部",
+      "底"
+    ]
+  },
+  {
+    "id": 398,
+    "english": "position",
+    "answers": [
+      "立場"
+    ]
+  },
+  {
+    "id": 399,
+    "english": "memory",
+    "answers": [
+      "記憶",
+      "記憶力"
+    ]
+  },
+  {
+    "id": 400,
+    "english": "level",
+    "answers": [
+      "レベル",
+      "水準"
+    ]
+  },
+  {
+    "id": 401,
+    "english": "figure",
+    "answers": [
+      "数",
+      "数値"
+    ]
+  },
+  {
+    "id": 402,
+    "english": "direction",
+    "answers": [
+      "方向"
+    ]
+  },
+  {
+    "id": 403,
+    "english": "bit",
+    "answers": [
+      "少し",
+      "少量"
+    ]
+  },
+  {
+    "id": 404,
+    "english": "contrast",
+    "answers": [
+      "対比",
+      "差異"
+    ]
+  },
+  {
+    "id": 405,
+    "english": "religion",
+    "answers": [
+      "宗教"
+    ]
+  },
+  {
+    "id": 406,
+    "english": "harmony",
+    "answers": [
+      "一致",
+      "調和"
+    ]
+  },
+  {
+    "id": 407,
+    "english": "pattern",
+    "answers": [
+      "図柄",
+      "模様"
+    ]
+  },
+  {
+    "id": 408,
+    "english": "stage",
+    "answers": [
+      "段階"
+    ]
+  },
+  {
+    "id": 409,
+    "english": "degree",
+    "answers": [
+      "程度"
+    ]
+  },
+  {
+    "id": 410,
+    "english": "emergency",
+    "answers": [
+      "緊急"
+    ]
+  },
+  {
+    "id": 411,
+    "english": "origin",
+    "answers": [
+      "起源"
+    ]
+  },
+  {
+    "id": 412,
+    "english": "battle",
+    "answers": [
+      "戦闘"
+    ]
+  },
+  {
+    "id": 413,
+    "english": "enemy",
+    "answers": [
+      "敵"
+    ]
+  },
+  {
+    "id": 414,
+    "english": "note",
+    "answers": [
+      "メモ"
+    ]
+  },
+  {
+    "id": 415,
+    "english": "countryside",
+    "answers": [
+      "田舎"
+    ]
+  },
+  {
+    "id": 416,
+    "english": "contest",
+    "answers": [
+      "コンテスト",
+      "競技会"
+    ]
+  },
+  {
+    "id": 417,
+    "english": "sort",
+    "answers": [
+      "種類"
+    ]
+  },
+  {
+    "id": 418,
+    "english": "depth",
+    "answers": [
+      "深さ"
+    ]
+  },
+  {
+    "id": 419,
+    "english": "top",
+    "answers": [
+      "最高部",
+      "頂上"
+    ]
+  },
+  {
+    "id": 420,
+    "english": "theme",
+    "answers": [
+      "テーマ",
+      "主題"
+    ]
+  },
+  {
+    "id": 421,
+    "english": "sentence",
+    "answers": [
+      "文"
+    ]
+  },
+  {
+    "id": 422,
+    "english": "cycle",
+    "answers": [
+      "周期"
+    ]
+  },
+  {
+    "id": 423,
+    "english": "concept",
+    "answers": [
+      "概念"
+    ]
+  },
+  {
+    "id": 424,
+    "english": "rhythm",
+    "answers": [
+      "リズム"
+    ]
+  },
+  {
+    "id": 425,
+    "english": "tradition",
+    "answers": [
+      "伝統"
+    ]
+  },
+  {
+    "id": 426,
+    "english": "theory",
+    "answers": [
+      "理論",
+      "説"
+    ]
+  },
+  {
+    "id": 427,
+    "english": "correct",
+    "answers": [
+      "正しい"
+    ]
+  },
+  {
+    "id": 428,
+    "english": "blank",
+    "answers": [
+      "白紙の",
+      "空白の"
+    ]
+  },
+  {
+    "id": 429,
+    "english": "quiet",
+    "answers": [
+      "静かな"
+    ]
+  },
+  {
+    "id": 430,
+    "english": "smooth",
+    "answers": [
+      "すべすべした",
+      "滑らかな"
+    ]
+  },
+  {
+    "id": 431,
+    "english": "wet",
+    "answers": [
+      "湿った",
+      "濡れた"
+    ]
+  },
+  {
+    "id": 432,
+    "english": "chief",
+    "answers": [
+      "最高の",
+      "最高位の"
+    ]
+  },
+  {
+    "id": 433,
+    "english": "raw",
+    "answers": [
+      "生の"
+    ]
+  },
+  {
+    "id": 434,
+    "english": "personal",
+    "answers": [
+      "個人の",
+      "個人的な"
+    ]
+  },
+  {
+    "id": 435,
+    "english": "double",
+    "answers": [
+      "２倍の"
+    ]
+  },
+  {
+    "id": 436,
+    "english": "dirty",
+    "answers": [
+      "汚れた"
+    ]
+  },
+  {
+    "id": 437,
+    "english": "normal",
+    "answers": [
+      "普通の"
+    ]
+  },
+  {
+    "id": 438,
+    "english": "full",
+    "answers": [
+      "いっぱいの"
+    ]
+  },
+  {
+    "id": 439,
+    "english": "simple",
+    "answers": [
+      "簡単な"
+    ]
+  },
+  {
+    "id": 440,
+    "english": "equal",
+    "answers": [
+      "同等の",
+      "等しい"
+    ]
+  },
+  {
+    "id": 441,
+    "english": "quick",
+    "answers": [
+      "すばやい",
+      "短時間の"
+    ]
+  },
+  {
+    "id": 442,
+    "english": "rapid",
+    "answers": [
+      "急激な",
+      "急速な"
+    ]
+  },
+  {
+    "id": 443,
+    "english": "ideal",
+    "answers": [
+      "理想的な"
+    ]
+  },
+  {
+    "id": 444,
+    "english": "rough",
+    "answers": [
+      "大まかな",
+      "粗い"
+    ]
+  },
+  {
+    "id": 445,
+    "english": "silent",
+    "answers": [
+      "無言の",
+      "静かな"
+    ]
+  },
+  {
+    "id": 446,
+    "english": "violent",
+    "answers": [
+      "暴力的な"
+    ]
+  },
+  {
+    "id": 447,
+    "english": "rich",
+    "answers": [
+      "豊富の",
+      "金持ちの"
+    ]
+  },
+  {
+    "id": 448,
+    "english": "perfect",
+    "answers": [
+      "完全な",
+      "完璧な"
+    ]
+  },
+  {
+    "id": 449,
+    "english": "weak",
+    "answers": [
+      "弱い",
+      "弱った"
+    ]
+  },
+  {
+    "id": 450,
+    "english": "upper",
+    "answers": [
+      "上の方の",
+      "高い方の"
+    ]
+  },
+  {
+    "id": 451,
+    "english": "inner",
+    "answers": [
+      "中心部の",
+      "内部の"
+    ]
+  },
+  {
+    "id": 452,
+    "english": "awful",
+    "answers": [
+      "ひどい"
+    ]
+  },
+  {
+    "id": 453,
+    "english": "false",
+    "answers": [
+      "間違った"
+    ]
+  },
+  {
+    "id": 454,
+    "english": "vivid",
+    "answers": [
+      "鮮やかな"
+    ]
+  },
+  {
+    "id": 455,
+    "english": "pure",
+    "answers": [
+      "純粋な"
+    ]
+  },
+  {
+    "id": 456,
+    "english": "minor",
+    "answers": [
+      "小さい方の",
+      "重要でない"
+    ]
+  },
+  {
+    "id": 457,
+    "english": "mild",
+    "answers": [
+      "天候が穏やかな"
+    ]
+  },
+  {
+    "id": 458,
+    "english": "admire",
+    "answers": [
+      "感嘆する",
+      "賞賛する"
+    ]
+  },
+  {
+    "id": 459,
+    "english": "drop",
+    "answers": [
+      "落とす"
+    ]
+  },
+  {
+    "id": 460,
+    "english": "reflect",
+    "answers": [
+      "反射する",
+      "映し出す"
+    ]
+  },
+  {
+    "id": 461,
+    "english": "dig",
+    "answers": [
+      "掘る"
+    ]
+  },
+  {
+    "id": 462,
+    "english": "beg",
+    "answers": [
+      "懇願する"
+    ]
+  },
+  {
+    "id": 463,
+    "english": "freeze",
+    "answers": [
+      "凍る"
+    ]
+  },
+  {
+    "id": 464,
+    "english": "adopt",
+    "answers": [
+      "採用する"
+    ]
+  },
+  {
+    "id": 465,
+    "english": "measure",
+    "answers": [
+      "測る"
+    ]
+  },
+  {
+    "id": 466,
+    "english": "flow",
+    "answers": [
+      "流れる"
+    ]
+  },
+  {
+    "id": 467,
+    "english": "fulfill",
+    "answers": [
+      "実現させる"
+    ]
+  },
+  {
+    "id": 468,
+    "english": "deliver",
+    "answers": [
+      "配達する"
+    ]
+  },
+  {
+    "id": 469,
+    "english": "wrap",
+    "answers": [
+      "包む"
+    ]
+  },
+  {
+    "id": 470,
+    "english": "knock",
+    "answers": [
+      "ノックする"
+    ]
+  },
+  {
+    "id": 471,
+    "english": "spell",
+    "answers": [
+      "つづる"
+    ]
+  },
+  {
+    "id": 472,
+    "english": "rush",
+    "answers": [
+      "急いで行く"
+    ]
+  },
+  {
+    "id": 473,
+    "english": "pray",
+    "answers": [
+      "祈る"
+    ]
+  },
+  {
+    "id": 474,
+    "english": "reject",
+    "answers": [
+      "拒絶する"
+    ]
+  },
+  {
+    "id": 475,
+    "english": "protest",
+    "answers": [
+      "抗議する"
+    ]
+  },
+  {
+    "id": 476,
+    "english": "handle",
+    "answers": [
+      "処理する",
+      "扱う"
+    ]
+  },
+  {
+    "id": 477,
+    "english": "disturb",
+    "answers": [
+      "邪魔する"
+    ]
+  },
+  {
+    "id": 478,
+    "english": "gather",
+    "answers": [
+      "集める"
+    ]
+  },
+  {
+    "id": 479,
+    "english": "copy",
+    "answers": [
+      "写しをとる"
+    ]
+  },
+  {
+    "id": 480,
+    "english": "press",
+    "answers": [
+      "押す"
+    ]
+  },
+  {
+    "id": 481,
+    "english": "consist",
+    "answers": [
+      "成り立つ"
+    ]
+  },
+  {
+    "id": 482,
+    "english": "assist",
+    "answers": [
+      "手助けする"
+    ]
+  },
+  {
+    "id": 483,
+    "english": "kick",
+    "answers": [
+      "蹴る"
+    ]
+  },
+  {
+    "id": 484,
+    "english": "link",
+    "answers": [
+      "結びつける",
+      "関連づける"
+    ]
+  },
+  {
+    "id": 485,
+    "english": "adjust",
+    "answers": [
+      "適応する",
+      "順応する"
+    ]
+  },
+  {
+    "id": 486,
+    "english": "defend",
+    "answers": [
+      "守る"
+    ]
+  },
+  {
+    "id": 487,
+    "english": "shut",
+    "answers": [
+      "閉じる",
+      "閉める"
+    ]
+  },
+  {
+    "id": 488,
+    "english": "bear",
+    "answers": [
+      "耐える"
+    ]
+  },
+  {
+    "id": 489,
+    "english": "task",
+    "answers": [
+      "仕事"
+    ]
+  },
+  {
+    "id": 490,
+    "english": "hug",
+    "answers": [
+      "ハグ",
+      "抱擁"
+    ]
+  },
+  {
+    "id": 491,
+    "english": "clue",
+    "answers": [
+      "手がかり"
+    ]
+  },
+  {
+    "id": 492,
+    "english": "percent",
+    "answers": [
+      "パーセント"
+    ]
+  },
+  {
+    "id": 493,
+    "english": "dozen",
+    "answers": [
+      "１ダース"
+    ]
+  },
+  {
+    "id": 494,
+    "english": "ghost",
+    "answers": [
+      "幽霊"
+    ]
+  },
+  {
+    "id": 495,
+    "english": "error",
+    "answers": [
+      "誤り"
+    ]
+  },
+  {
+    "id": 496,
+    "english": "trend",
+    "answers": [
+      "トレンド",
+      "流行"
+    ]
+  },
+  {
+    "id": 497,
+    "english": "thought",
+    "answers": [
+      "考え"
+    ]
+  },
+  {
+    "id": 498,
+    "english": "alarm",
+    "answers": [
+      "警報"
+    ]
+  },
+  {
+    "id": 499,
+    "english": "sample",
+    "answers": [
+      "見本",
+      "試供品"
+    ]
+  },
+  {
+    "id": 500,
+    "english": "shadow",
+    "answers": [
+      "影",
+      "陰"
+    ]
+  },
+  {
+    "id": 501,
+    "english": "shade",
+    "answers": [
+      "日陰",
+      "陰"
+    ]
+  },
+  {
+    "id": 502,
+    "english": "standard",
+    "answers": [
+      "基準",
+      "標準"
+    ]
+  },
+  {
+    "id": 503,
+    "english": "hunger",
+    "answers": [
+      "空腹",
+      "飢え"
+    ]
+  },
+  {
+    "id": 504,
+    "english": "appeal",
+    "answers": [
+      "要求",
+      "訴え"
+    ]
+  },
+  {
+    "id": 505,
+    "english": "harm",
+    "answers": [
+      "危害",
+      "害"
+    ]
+  },
+  {
+    "id": 506,
+    "english": "pile",
+    "answers": [
+      "積み重ね"
+    ]
+  },
+  {
+    "id": 507,
+    "english": "plenty",
+    "answers": [
+      "たくさん"
+    ]
+  },
+  {
+    "id": 508,
+    "english": "edge",
+    "answers": [
+      "端",
+      "縁"
+    ]
+  },
+  {
+    "id": 509,
+    "english": "poison",
+    "answers": [
+      "毒"
+    ]
+  },
+  {
+    "id": 510,
+    "english": "scale",
+    "answers": [
+      "目盛り",
+      "規模"
+    ]
+  },
+  {
+    "id": 511,
+    "english": "section",
+    "answers": [
+      "区分",
+      "節"
+    ]
+  },
+  {
+    "id": 512,
+    "english": "attempt",
+    "answers": [
+      "試み"
+    ]
+  },
+  {
+    "id": 513,
+    "english": "merit",
+    "answers": [
+      "利点",
+      "長所"
+    ]
+  },
+  {
+    "id": 514,
+    "english": "trick",
+    "answers": [
+      "いたずら"
+    ]
+  },
+  {
+    "id": 515,
+    "english": "second",
+    "answers": [
+      "少しの間",
+      "秒"
+    ]
+  },
+  {
+    "id": 516,
+    "english": "medium",
+    "answers": [
+      "媒体",
+      "手段"
+    ]
+  },
+  {
+    "id": 517,
+    "english": "unit",
+    "answers": [
+      "単位"
+    ]
+  },
+  {
+    "id": 518,
+    "english": "ambition",
+    "answers": [
+      "野心",
+      "願望"
+    ]
+  },
+  {
+    "id": 519,
+    "english": "midnight",
+    "answers": [
+      "夜の１２時"
+    ]
+  },
+  {
+    "id": 520,
+    "english": "power",
+    "answers": [
+      "力"
+    ]
+  },
+  {
+    "id": 521,
+    "english": "principle",
+    "answers": [
+      "信条"
+    ]
+  },
+  {
+    "id": 522,
+    "english": "vision",
+    "answers": [
+      "展望"
+    ]
+  },
+  {
+    "id": 523,
+    "english": "quarter",
+    "answers": [
+      "4分の1"
+    ]
+  },
+  {
+    "id": 524,
+    "english": "luck",
+    "answers": [
+      "幸運",
+      "運"
+    ]
+  },
+  {
+    "id": 525,
+    "english": "quantity",
+    "answers": [
+      "分量",
+      "数量"
+    ]
+  },
+  {
+    "id": 526,
+    "english": "fault",
+    "answers": [
+      "罪",
+      "責任"
+    ]
+  },
+  {
+    "id": 527,
+    "english": "somehow",
+    "answers": [
+      "何とかして"
+    ]
+  },
+  {
+    "id": 528,
+    "english": "forever",
+    "answers": [
+      "永遠に"
+    ]
+  },
+  {
+    "id": 529,
+    "english": "mostly",
+    "answers": [
+      "たいてい",
+      "主に"
+    ]
+  },
+  {
+    "id": 530,
+    "english": "forward",
+    "answers": [
+      "先に",
+      "前へ"
+    ]
+  },
+  {
+    "id": 531,
+    "english": "nowadays",
+    "answers": [
+      "最近では",
+      "近ごろ"
+    ]
+  },
+  {
+    "id": 532,
+    "english": "ahead",
+    "answers": [
+      "前方に"
+    ]
+  },
+  {
+    "id": 533,
+    "english": "apart",
+    "answers": [
+      "離れて"
+    ]
+  },
+  {
+    "id": 534,
+    "english": "altogether",
+    "answers": [
+      "まったく",
+      "完全に"
+    ]
+  },
+  {
+    "id": 535,
+    "english": "throughout",
+    "answers": [
+      "〜の間じゅう"
+    ]
+  },
+  {
+    "id": 536,
+    "english": "beyond",
+    "answers": [
+      "〜の向こうに"
+    ]
+  },
+  {
+    "id": 537,
+    "english": "toward",
+    "answers": [
+      "〜の方向へ"
+    ]
+  },
+  {
+    "id": 538,
+    "english": "within",
+    "answers": [
+      "〜以内に"
+    ]
+  },
+  {
+    "id": 539,
+    "english": "above",
+    "answers": [
+      "〜の上方に"
+    ]
+  },
+  {
+    "id": 540,
+    "english": "below",
+    "answers": [
+      "〜より下に"
+    ]
+  },
+  {
+    "id": 541,
+    "english": "per",
+    "answers": [
+      "〜につき"
+    ]
+  },
+  {
+    "id": 542,
+    "english": "except",
+    "answers": [
+      "〜を除いて"
+    ]
+  },
+  {
+    "id": 543,
+    "english": "beside",
+    "answers": [
+      "〜のそばに"
+    ]
+  },
+  {
+    "id": 544,
+    "english": "unlike",
+    "answers": [
+      "〜と違って"
+    ]
+  },
+  {
+    "id": 545,
+    "english": "outside",
+    "answers": [
+      "〜の外に"
+    ]
+  },
+  {
+    "id": 546,
+    "english": "inside",
+    "answers": [
+      "〜の中に"
+    ]
+  },
+  {
+    "id": 547,
+    "english": "against",
+    "answers": [
+      "〜に反対して"
+    ]
+  },
+  {
+    "id": 548,
+    "english": "beneath",
+    "answers": [
+      "〜の下に"
+    ]
+  },
+  {
+    "id": 549,
+    "english": "plus",
+    "answers": [
+      "〜を加えて"
+    ]
+  },
+  {
+    "id": 550,
+    "english": "across",
+    "answers": [
+      "〜を横切って"
+    ]
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "id": "kanji",
+    "name": "漢字",
+    "color": "#8b5cf6"
+  },
+  {
+    "id": "english",
+    "name": "英語",
+    "color": "#06b6d4"
+  },
+  {
+    "id": "chemistry",
+    "name": "化学",
+    "color": "#f97316",
+    "locked": true
+  },
+  {
+    "id": "social",
+    "name": "社会",
+    "color": "#22c55e",
+    "locked": true
+  },
+  {
+    "id": "technology",
+    "name": "技術",
+    "color": "#ef4444",
+    "locked": true
+  },
+  {
+    "id": "home-economics",
+    "name": "家庭",
+    "color": "#eab308",
+    "locked": true
+  }
+]
